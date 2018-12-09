@@ -1,1 +1,0 @@
-![](https://github.com/Montx15/Stage-with-Arduino/blob/master/1.jpg)
